@@ -1,4 +1,4 @@
-# Night Vision
+# Nightcord
 
 An Android app that turns your phone screen into a night-vision style viewer. It brightens the live camera image; it does not use the flashlight.
 
